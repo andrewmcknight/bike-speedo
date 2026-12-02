@@ -3,7 +3,7 @@
 
 A DIY bicycle speedometer and odometer built in one week using spare parts, $0 budget. The device measures and displays real-time speed and total distance traveled on a handlebar-mounted LCD. I used it for fun on my commute to/from school.
 
-[Watch the demo video](media/bike-spedo-movie.mp4)
+https://github.com/user-attachments/assets/9f33ce52-cf62-464b-aeda-6d9e4e679419
 
 ## How It Works
 
